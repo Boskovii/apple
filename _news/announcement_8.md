@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Awarded the NSF Graduate Research Fellowship (GRFP) for the proposal "Adaptive Neck-Shoulder Exoskeleton for Reducing Surgeon Fatigue" ([PDF](/apple/assets/pdf/NSF_GRFP_Research_Plan.pdf), [Georgia Tech News](https://www.gatech.edu/news/2026/05/21/georgia-tech-students-and-alumni-awarded-prestigious-nsf-fellowships)). I declined the award.
+Awarded the NSF Graduate Research Fellowship (GRFP) for the proposal "Adaptive Neck-Shoulder Exoskeleton for Reducing Surgeon Fatigue" ([PDF](/apple/assets/pdf/NSF_GRFP_Research_Plan.pdf), [Georgia Tech News](https://www.gatech.edu/news/2026/05/21/georgia-tech-students-and-alumni-awarded-prestigious-nsf-fellowships)). I declined the award because I was not enrolling in a graduate program that fall.
