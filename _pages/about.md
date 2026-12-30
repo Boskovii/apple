@@ -29,7 +29,7 @@ latest_posts:
 
 I design and test hardware that people wear. My work combines mechanical engineering with human-subject research: learning what users need, building prototypes, measuring how they perform on people, and using the results to improve the design.
 
-I am currently a Research Fellow in Bioengineering at the [Harvard Biodesign Lab](https://biodesign.seas.harvard.edu/), where I work with Prof. Conor Walsh on a powered ankle exoskeleton for people recovering from stroke. I support participant studies, troubleshoot and redesign the hardware, and lead the effort to move the device from the lab toward home use.
+I am currently a Research Fellow in Bioengineering at the [Harvard Biodesign Lab](https://biodesign.seas.harvard.edu/), where I work with Prof. Conor Walsh on a powered ankle exoskeleton for people recovering from stroke. I support participant studies, troubleshoot and redesign hardware, and lead the effort to move the device from the lab toward home use.
 
 
 I earned my B.S. in Mechanical Engineering from Georgia Tech, where I worked with Prof. Aaron Young in the [EPIC Lab](https://epic.gatech.edu/) and Prof. Gregory Sawicki in the [PoWeR Lab](https://power.me.gatech.edu/). I also interned at Boston Scientific, where I reduced the cycle time of a laser ablation process by 64%, and evaluated the ergonomics of dashboard controls for Georgia Tech's HyTech Racing team.
