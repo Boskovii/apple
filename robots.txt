@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://boskovii.github.io/apple/sitemap.xml
