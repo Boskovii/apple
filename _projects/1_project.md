@@ -1,0 +1,96 @@
+---
+layout: page
+title: Robotic Hip Exoskeleton
+description: User interviews, a redesigned thigh interface, and human-subject testing of a hip exoskeleton
+img: assets/img/full_exo_front.png
+importance: 1
+category: research
+---
+
+
+**Exoskeleton and Prosthetic Intelligent Controls Lab**  
+*Principal Investigator: Prof. Aaron Young* | Aug 2023 - May 2026
+
+My team developed a hip exoskeleton to serve as a research platform for evaluating biological torque estimation and on-body sensing as a control strategy for post-stroke walking. The system was designed to enable studies on how real-time torque estimates derived from wearable IMUs can synchronize assistance with a user's intent without relying on less accurate on-device sensors.
+
+My contributions spanned the mechanical design and biomechanical analysis tasks required to support this goal: designing and analyzing structural components, fabricating lightweight composite hardware, and conducting multimodal locomotion experiments with both able-bodied and stroke-impaired participants.
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/Exo with Subject.png" caption="Robotic Hip Exoskeleton with Second-Skin On-Body Sensor Suit." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+---
+
+## From User Interviews to a New Thigh Interface
+
+One of my first major responsibilities in the EPIC Lab was to redesign the exoskeleton's thigh interface. Instead of directly iterating on the existing hardware, I began by interviewing three former users to understand the root cause of the recurring discomfort and skin irritation they experienced at the rigid thigh strut. These conversations made it clear that the primary issue was misalignment between the biological hip joint and the exoskeleton’s actuator axis, which caused repeated separation, rubbing, and skin irritation during use.
+
+A review of prior work showed that soft, compliant interfaces can mitigate misalignment but cannot transmit the high torques required for post-stroke hip joint assistance. To bridge this gap, I explored a hybrid approach and developed a **passive 3-degree-of-freedom planar mobility mechanism** that allows controlled motion within the thigh plane while maintaining rigid torque transmission. The design permits rotation and translation during gait, with elastic elements providing restoring forces that return the thigh strut to a neutral position after each cycle.
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/PMMExploded.jpg" caption="Passive 3-DOF planar mobility mechanism." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/ThighInterfaceSubassembly.jpg" caption="Thigh interface subassembly." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+This mechanism contributed to reports of increased user comfort in our new exoskeleton. Working on this project taught me a key engineering lesson early in my research career: taking time to understand current limitations leads to more effective and creative design solutions than blindly iterating on inherited hardware. I presented this mechanism at the Gulf Coast Undergraduate Research Symposium at Rice University in October 2025 ([abstract](/apple/assets/pdf/GCURS_2025_Abstract.pdf)).
+
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        <video src="{{ '/assets/video/web/old_thigh_interface.mp4' | relative_url }}" autoplay loop muted playsinline preload="auto" style="width: 100%; border-radius: 3px; display: block;"></video>
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        <video src="{{ '/assets/video/web/full_pmm_demo.mp4' | relative_url }}" autoplay loop muted playsinline preload="auto" style="width: 100%; border-radius: 3px; display: block;"></video>
+    </div>
+</div>
+<div class="caption">
+    Comparison of the old thigh interface (left) and the new passive 3-DOF planar mobility mechanism (right).
+</div>
+
+## Multimodal Human-Subject Testing & Clinical Evaluation
+
+I conducted locomotion experiments using a comprehensive sensor suite including **VICON motion capture, force plates, EMG, IMUs, and insole pressure sensors** to build datasets for training biological torque estimation algorithms. To handle the complexity of these multimodal datasets, I developed automated MATLAB tools for data validation and preprocessing. I supported experimental setups for both able-bodied participants and stroke-impaired individuals, working to ensure consistent data collection across diverse gait patterns and impairment levels. I also conducted clinical evaluations of stroke participants using the **Fugl-Meyer Assessment** and used assessment outcomes to contextualize gait mechanics across different impairment levels.
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/DataProcessing.png" caption="Automated visualization and outlier flagging (red) for IMU data." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+## Hardware Development
+
+I designed and prototyped several core hardware subsystems of the exoskeleton, including the thigh struts, actuator mounts, and the thigh interface mechanism described above. Using SolidWorks FEA, I optimized the strut structures to reduce mass by more than 35% while maintaining stiffness above safety margins. I also incorporated a modular thigh strut design with several sizes to ensure the exoskeleton fit users from the 1st to the 99th percentile, thereby accommodating stroke survivors who often experience weight changes due to immobility.
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/full_exo_front.png" caption="Full Robotic Hip Exoskeleton Assembly." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+## Rapid Prototyping & Composite Fabrication
+
+I fabricated functional prototypes using **SLS, SLA, and FDM additive manufacturing** to iterate on design concepts rapidly. I then manufactured final exoskeleton components using both **wet-laminated and prepreg carbon-fiber layups** to maximize strength-to-weight ratio. Through iterative mold design, I achieved consistent composite quality that met structural requirements while minimizing weight.
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/Carbon Fiber.jpg" caption="Wet-Laminated Carbon Fiber Layup Process." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+## Team Leadership
+
+I coordinated and mentored a team of undergraduate researchers across mechanical design, fabrication, data processing, and experimental workflows, ensuring the project's continued progress and knowledge transfer. 
+
+<div class="row">
+    <div class="col-sm-8 mt-3 mt-md-0" style="max-width: 600px; margin: 0 auto;">
+        {% include figure.liquid loading="eager" path="assets/img/VIP Team.jpg" caption="Research team developing our hip exoskeleton." class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>

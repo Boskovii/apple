@@ -1,0 +1,139 @@
+<ul class="card-text font-weight-light list-group list-group-flush">
+  {% for content in entry.contents %}
+    <li class="list-group-item">
+      <div class="row">
+        {% if content.year %}
+          <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 120px">
+            <table class="table-cv">
+              <tbody>
+                <tr>
+                  <td>
+                    <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 120px">
+                      {{- content.year | replace: ' - ', ' –<br>' -}}
+                    </span>
+                  </td>
+                </tr>
+                {% if content.location %}
+                  <tr>
+                    <td>
+                      <p class="location">
+                        <i class="fa-solid fa-location-dot iconlocation"></i>
+                        {{ content.location }}
+                      </p>
+                    </td>
+                  </tr>
+                {% endif %}
+              </tbody>
+            </table>
+          </div>
+        {% endif %}
+        <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0" style="margin-left: 20px">
+          {% if content.title %}
+            <h6 class="title font-weight-bold ml-1 ml-md-4" style="margin-bottom: 0.25rem; margin-top: 0.5rem">
+              {% if content.url %}
+                <a href="{{ content.url | relative_url }}">{{ content.title }}</a>
+              {% else %}
+                {{ content.title }}
+              {% endif %}
+            </h6>
+          {% endif %}
+          {% if content.department or content.institution %}
+            <table class="table-cv ml-1 ml-md-4 institution" style="margin-top: 0.25rem; margin-bottom: 0">
+              <tbody>
+                {% if content.institution %}
+                  <tr>
+                    <td style="vertical-align: top; text-align: center" class="institution">
+                      <i class="fa-solid fa-building-columns iconinstitution"></i>
+                    </td>
+                    <td class="institution">{{ content.institution }}</td>
+                  </tr>
+                {% endif %}
+                {% if content.department %}
+                  <tr>
+                    <td style="vertical-align: top; text-align: center" class="department">
+                      <i class="fa-regular fa-circle-dot icondepartment"></i>
+                    </td>
+                    <td class="department">{{ content.department }}</td>
+                  </tr>
+                {% endif %}
+              </tbody>
+            </table>
+          {% endif %}
+          {% if content.maindescription %}
+            <div class="ml-1 ml-md-4">{{ content.maindescription }}</div>
+          {% endif %}
+          {% if content.description %}
+            <ul class="items">
+              {% for item in content.description %}
+                <li>
+                  {% if item.contents %}
+                    <span class="item-title">{{ item.title }}</span>
+                    <ul class="subitems">
+                      {% for subitem in item.contents %}
+                        <li>
+                          <span class="subitem">{{ subitem }}</span>
+                        </li>
+                      {% endfor %}
+                    </ul>
+                  {% else %}
+                    <span class="item">{{ item | replace: '<em>', '<em style="font-style: italic; font-family: inherit;">' | replace: '<i>', '<i style="font-style: italic; font-family: inherit;">' }}</span>
+                  {% endif %}
+                </li>
+              {% endfor %}
+            </ul>
+          {% endif %}
+          {% if content.items %}
+            {% if entry.title == 'Honors and Awards' %}
+              <div class="ml-1 ml-md-4 no-math">
+                {% for item in content.items %}
+                  <div style="margin-bottom: 0.75rem;">
+                    {% if item.contents %}
+                      <div style="font-weight: bold; margin-bottom: 0.25rem; font-family: inherit; font-style: normal;">{{ item.title }}</div>
+                      <div style="font-weight: normal; font-style: normal; font-family: inherit;" class="no-math">{{ item.contents[0] }}</div>
+                    {% else %}
+                      <span class="item no-math" style="font-family: inherit; font-weight: bold;">{{ item.title | default: item }}</span>
+                    {% endif %}
+                  </div>
+                {% endfor %}
+              </div>
+            {% else %}
+              <ul class="items">
+                {% for item in content.items %}
+                  <li>
+                    {% if item.contents %}
+                      <span class="item-title">{{ item.title }}</span>
+                      <ul class="subitems">
+                        {% for subitem in item.contents %}
+                          <li>
+                            <span class="subitem">{{ subitem }}</span>
+                          </li>
+                        {% endfor %}
+                      </ul>
+                    {% else %}
+                      <span class="item">{{ item }}</span>
+                    {% endif %}
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          {% endif %}
+          {% if content.linkitems %}
+            <div class="container-links ml-1 ml-md-4">
+              {% for item in content.linkitems %}
+                {% if item.link %}
+                  <div class="container-link-button">
+                    {% if item.linkname %}
+                      <a href="{{ item.link }}" target="_blank" class="btncv z-depth-0">{{ item.linkname }}</a>
+                    {% else %}
+                      <a href="{{ item.link }}" target="_blank" class="btncv z-depth-0">doc</a>
+                    {% endif %}
+                  </div>
+                {% endif %}
+              {% endfor %}
+            </div>
+          {% endif %}
+        </div>
+      </div>
+    </li>
+  {% endfor %}
+</ul>
