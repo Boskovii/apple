@@ -32,7 +32,7 @@ I collaborate with graduate students and physical therapists to assist with part
 
 ## Sensor Data Analysis
 
-I am working to reduce the number of sensors the exoskeleton needs. To test ideas offline, I recreate parts of the device's ROS software as MATLAB scripts, using AI tools to speed up the work, and run them on recorded study data. I then check whether gait events can still be detected reliably with fewer sensors by comparing the results against motion capture. I also use Python to visualize the sensor data.
+I am working to reduce the number of sensors the exoskeleton needs. To test ideas offline, I recreate parts of the device's ROS software as MATLAB scripts and run them on recorded study data. I then check whether gait events can still be detected reliably with fewer sensors by comparing the results against motion capture. I also use Python to visualize the sensor data.
 
 ## Control Box Redesign
 
