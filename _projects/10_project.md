@@ -3,7 +3,7 @@ layout: page
 title: Interface Design Evaluation Framework
 description: Deciding what to measure when evaluating the safety, comfort, fit, usability, and performance of wearable interfaces
 img: assets/img/thesis_thumbnail.png
-importance: 2
+importance: 2.1
 category: research
 ---
 

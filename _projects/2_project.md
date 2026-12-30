@@ -3,7 +3,7 @@ layout: page
 title: Robotic Dynamometer
 description: Measurement platform for ankle torque and how people control force
 img: assets/img/dyno_side.png
-importance: 3
+importance: 2
 category: research
 ---
 
